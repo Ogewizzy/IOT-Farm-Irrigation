@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Farm | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌿 Farm Monitoring Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="analytics.html">Analytics</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="grid">
+      <div class="card" id="weather-card">
+        <h3>Weather</h3>
+        <p id="weather"></p>
+      </div>
+
+      <div class="card" id="sensor-card">
+        <h3>Soil & Irrigation</h3>
+        <p id="moisture"></p>
+        <p id="temperature"></p>
+        <p id="humidity"></p>
+        <p id="irrigation"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Recent Evaluation Logs</h3>
+      <table id="log-table">
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Moisture</th>
+            <th>Temp (°C)</th>
+            <th>Humidity (%)</th>
+            <th>Irrigation</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>© 2025 SmartFarm IoT System – Developed by Ogechi Ukanwa</footer>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
